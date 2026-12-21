@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- LUNA gothic portrait: long black hair, violet sheen, magenta eyes & lips,
+         hot-pink heart hairpin, crescent moon. Inspired by Luna's portrait. -->
+
+    <!-- Back hair (long, flowing) -->
+    <path
+        android:fillColor="#FF12041C"
+        android:pathData="M54,14 C34,14 24,30 24,50 C24,70 28,86 36,94 L72,94 C80,86 84,70 84,50 C84,30 74,14 54,14 Z" />
+
+    <!-- Hair violet sheen (left + right strands) -->
+    <path
+        android:fillColor="#FF7C3AED"
+        android:pathData="M32,38 C29,52 30,68 35,84 C33,68 33,52 37,40 Z" />
+    <path
+        android:fillColor="#FF7C3AED"
+        android:pathData="M76,38 C79,52 78,68 73,84 C75,68 75,52 71,40 Z" />
+
+    <!-- Face -->
+    <path
+        android:fillColor="#FFF3E8FF"
+        android:pathData="M54,28 C43,28 37,37 37,50 C37,63 44,73 54,73 C64,73 71,63 71,50 C71,37 65,28 54,28 Z" />
+
+    <!-- Fringe / bangs over forehead -->
+    <path
+        android:fillColor="#FF1A0A2E"
+        android:pathData="M37,44 C40,34 47,29 54,29 C61,29 68,34 71,44 C66,38 60,35 54,35 C48,35 42,38 37,44 Z" />
+
+    <!-- Left eye -->
+    <path
+        android:fillColor="#FF2A0A3E"
+        android:pathData="M44,50 C46,47.5 50,47.5 52,50 C50,52.5 46,52.5 44,50 Z" />
+    <path
+        android:fillColor="#FFC026D3"
+        android:pathData="M47,49 C48,48 49.6,48 50.6,49 C49.6,50.4 48,50.4 47,49 Z" />
+
+    <!-- Right eye -->
+    <path
+        android:fillColor="#FF2A0A3E"
+        android:pathData="M56,50 C58,47.5 62,47.5 64,50 C62,52.5 58,52.5 56,50 Z" />
+    <path
+        android:fillColor="#FFC026D3"
+        android:pathData="M59,49 C60,48 61.6,48 62.6,49 C61.6,50.4 60,50.4 59,49 Z" />
+
+    <!-- Lips -->
+    <path
+        android:fillColor="#FFC026D3"
+        android:pathData="M49,62 C52,60.3 56,60.3 59,62 C56,64.2 52,64.2 49,62 Z" />
+
+    <!-- Heart hairpin (upper left of hair) -->
+    <path
+        android:fillColor="#FFFF00AA"
+        android:pathData="M40,30 C38.6,28.4 36,28.4 34.6,30 C33.2,31.6 33.2,33.6 34.6,35.2 L40,40 L45.4,35.2 C46.8,33.6 46.8,31.6 45.4,30 C44,28.4 41.4,28.4 40,30 Z" />
+
+    <!-- Crescent moon (upper right) -->
+    <path
+        android:fillColor="#FFE9D5FF"
+        android:pathData="M78,20 A8,8 0 1,1 70,28 A6,6 0 1,0 78,20 Z" />
+</vector>
